@@ -1,0 +1,1197 @@
+[
+  {
+    "id": "tlg-001",
+    "name": "India Code",
+    "domains": [
+      "indiacode.nic.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-002",
+    "name": "Supreme Court of India",
+    "domains": [
+      "sci.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-003",
+    "name": "e-SCR",
+    "domains": [
+      "scr.sci.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-004",
+    "name": "National Judicial Data Grid",
+    "domains": [
+      "njdg.ecourts.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-005",
+    "name": "eCourts Services",
+    "domains": [
+      "ecourts.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-006",
+    "name": "High Courts of India",
+    "domains": [
+      "hcservices.ecourts.gov.in",
+      "delhihighcourt.nic.in",
+      "allahabadhighcourt.in",
+      "bombayhighcourt.nic.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-007",
+    "name": "Department of Legal Affairs",
+    "domains": [
+      "legalaffairs.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-008",
+    "name": "Legislative Department",
+    "domains": [
+      "legislative.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-009",
+    "name": "Press Information Bureau",
+    "domains": [
+      "pib.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-010",
+    "name": "Law Commission of India",
+    "domains": [
+      "lawcommissionofindia.nic.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-011",
+    "name": "NALSA",
+    "domains": [
+      "nalsa.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=2",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-012",
+    "name": "NJRS",
+    "domains": [
+      "njrs.itd.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=2",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-013",
+    "name": "e-Gazette of India",
+    "domains": [
+      "egazette.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=2",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-014",
+    "name": "RTI Online",
+    "domains": [
+      "rtionline.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=2",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-015",
+    "name": "NCLT",
+    "domains": [
+      "nclt.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=2",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-016",
+    "name": "State law departments and gazettes",
+    "domains": [
+      "india.gov.in",
+      "egazette.gov.in"
+    ],
+    "tier": "directory",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=2",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-017",
+    "name": "Indian Kanoon",
+    "domains": [
+      "indiankanoon.org"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=2",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-018",
+    "name": "LII of India",
+    "domains": [
+      "liiofindia.org"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=2",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-019",
+    "name": "CaseMine",
+    "domains": [
+      "casemine.com"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=2",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-020",
+    "name": "LiveLaw",
+    "domains": [
+      "livelaw.in"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=2",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-021",
+    "name": "Bar and Bench",
+    "domains": [
+      "barandbench.com"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=3",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-022",
+    "name": "PRS Legislative Research",
+    "domains": [
+      "prsindia.org"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=3",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-023",
+    "name": "AdvocateKhoj",
+    "domains": [
+      "advocatekhoj.com"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=3",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-024",
+    "name": "SCC Online Blog",
+    "domains": [
+      "scconline.com"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=3",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-025",
+    "name": "IALS",
+    "domains": [
+      "ials.sas.ac.uk"
+    ],
+    "tier": "directory",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=3",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-026",
+    "name": "Azim Premji University guides",
+    "domains": [
+      "azimpremjiuniversity.edu.in"
+    ],
+    "tier": "directory",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=3",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-027",
+    "name": "National Archives of India",
+    "domains": [
+      "nationalarchives.nic.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=3",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-028",
+    "name": "Digitised Indian Law Reports 1876–1940",
+    "domains": [
+      "libguides.bodleian.ox.ac.uk"
+    ],
+    "tier": "directory",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=3",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-029",
+    "name": "WorldLII",
+    "domains": [
+      "worldlii.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=3",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-030",
+    "name": "CommonLII",
+    "domains": [
+      "commonlii.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=3",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-031",
+    "name": "Free Access to Law Movement",
+    "domains": [
+      "falm.info"
+    ],
+    "tier": "directory",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=4",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-032",
+    "name": "WIPO Lex",
+    "domains": [
+      "wipo.int"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=4",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-033",
+    "name": "Google Scholar case law",
+    "domains": [
+      "scholar.google.com"
+    ],
+    "tier": "directory",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=4",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-034",
+    "name": "GlobaLex",
+    "domains": [
+      "nyulawglobal.org"
+    ],
+    "tier": "directory",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=4",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-035",
+    "name": "Guide to Law Online",
+    "domains": [
+      "loc.gov"
+    ],
+    "tier": "directory",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=4",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-036",
+    "name": "Justia",
+    "domains": [
+      "justia.com"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=4",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-037",
+    "name": "Cornell LII",
+    "domains": [
+      "law.cornell.edu"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=4",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-038",
+    "name": "CourtListener",
+    "domains": [
+      "courtlistener.com"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=4",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-039",
+    "name": "Caselaw Access Project",
+    "domains": [
+      "case.law"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=4",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-040",
+    "name": "Congress.gov",
+    "domains": [
+      "congress.gov"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=4",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-041",
+    "name": "GovInfo",
+    "domains": [
+      "govinfo.gov"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=5",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-042",
+    "name": "Oyez",
+    "domains": [
+      "oyez.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=5",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-043",
+    "name": "FindLaw / SCOTUSblog",
+    "domains": [
+      "findlaw.com",
+      "scotusblog.com"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=5",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-044",
+    "name": "UK legislation",
+    "domains": [
+      "legislation.gov.uk"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=5",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-045",
+    "name": "BAILII",
+    "domains": [
+      "bailii.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=5",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-046",
+    "name": "Find Case Law",
+    "domains": [
+      "caselaw.nationalarchives.gov.uk"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=5",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-047",
+    "name": "UK Supreme Court",
+    "domains": [
+      "supremecourt.uk"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=5",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-048",
+    "name": "Law Commission / Irish Statute Book",
+    "domains": [
+      "lawcom.gov.uk",
+      "irishstatutebook.ie"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=5",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-049",
+    "name": "EUR-Lex",
+    "domains": [
+      "eur-lex.europa.eu"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=5",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-050",
+    "name": "CURIA",
+    "domains": [
+      "curia.europa.eu"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=5",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-051",
+    "name": "HUDOC",
+    "domains": [
+      "hudoc.echr.coe.int"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=6",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-052",
+    "name": "N-Lex / Common Portal of National Case Law",
+    "domains": [
+      "n-lex.europa.eu",
+      "e-justice.europa.eu"
+    ],
+    "tier": "directory",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=6",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-053",
+    "name": "CanLII",
+    "domains": [
+      "canlii.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=6",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-054",
+    "name": "Justice Laws / Supreme Court of Canada",
+    "domains": [
+      "laws-lois.justice.gc.ca",
+      "scc-csc.ca"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=6",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-055",
+    "name": "AustLII",
+    "domains": [
+      "austlii.edu.au"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=6",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-056",
+    "name": "NZLII / PacLII",
+    "domains": [
+      "nzlii.org",
+      "paclii.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=6",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-057",
+    "name": "AfricanLII",
+    "domains": [
+      "africanlii.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=6",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-058",
+    "name": "SAFLII",
+    "domains": [
+      "saflii.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=6",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-059",
+    "name": "Kenya Law / NigeriaLII",
+    "domains": [
+      "kenyalaw.org",
+      "nigerialii.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=6",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-060",
+    "name": "AsianLII / HKLII",
+    "domains": [
+      "asianlii.org",
+      "hklii.hk"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=6",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-061",
+    "name": "Singapore Statutes / Japan Law Translation / Pakistan Code / Bangladesh Laws",
+    "domains": [
+      "sso.agc.gov.sg",
+      "japaneselawtranslation.go.jp",
+      "pakistancode.gov.pk",
+      "bdlaws.minlaw.gov.bd"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=7",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-062",
+    "name": "UN Treaty Collection",
+    "domains": [
+      "treaties.un.org"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=7",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-063",
+    "name": "Refworld",
+    "domains": [
+      "refworld.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=7",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-064",
+    "name": "ICRC IHL",
+    "domains": [
+      "ihl-databases.icrc.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=7",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-065",
+    "name": "International Court of Justice",
+    "domains": [
+      "icj-cij.org"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=7",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-066",
+    "name": "ICC / Legal Tools",
+    "domains": [
+      "icc-cpi.int",
+      "legal-tools.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=7",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-067",
+    "name": "OHCHR Treaty Body Database",
+    "domains": [
+      "tbinternet.ohchr.org"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=7",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-068",
+    "name": "UNCITRAL / WorldCourts",
+    "domains": [
+      "uncitral.un.org",
+      "worldcourts.com"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=7",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-069",
+    "name": "SCR portal",
+    "domains": [
+      "scr.sci.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=7",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-070",
+    "name": "SUVAS translated judgments",
+    "domains": [
+      "sci.gov.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=7",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-071",
+    "name": "Tele-Law / Nyaya Bandhu",
+    "domains": [
+      "tele-law.in",
+      "probono-doj.in"
+    ],
+    "tier": "directory",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=8",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-072",
+    "name": "Parliament Digital Library",
+    "domains": [
+      "eparlib.sansad.in"
+    ],
+    "tier": "official",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=8",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-073",
+    "name": "Shodhganga",
+    "domains": [
+      "shodhganga.inflibnet.ac.in"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=8",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-074",
+    "name": "Nyaaya",
+    "domains": [
+      "nyaaya.org"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=8",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-075",
+    "name": "Supreme Court Observer",
+    "domains": [
+      "scobserver.in"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=8",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-076",
+    "name": "India Justice Report",
+    "domains": [
+      "indiajusticereport.org"
+    ],
+    "tier": "secondary",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=8",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-077",
+    "name": "OpenNyAI",
+    "domains": [
+      "opennyai.org"
+    ],
+    "tier": "directory",
+    "region": "India",
+    "guide": "https://www.thelegalgazette.org/resources?page=8",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-078",
+    "name": "Constitute",
+    "domains": [
+      "constituteproject.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=8",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-079",
+    "name": "ECOLEX",
+    "domains": [
+      "ecolex.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=8",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-080",
+    "name": "Climate Change Laws of the World",
+    "domains": [
+      "climate-laws.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=8",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-081",
+    "name": "NATLEX / NORMLEX",
+    "domains": [
+      "natlex.ilo.org",
+      "normlex.ilo.org"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=9",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-082",
+    "name": "SHERLOC",
+    "domains": [
+      "sherloc.unodc.org"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=9",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-083",
+    "name": "italaw",
+    "domains": [
+      "italaw.com"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=9",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-084",
+    "name": "WTO dispute settlement",
+    "domains": [
+      "wto.org"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=9",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-085",
+    "name": "IALS Eagle-i",
+    "domains": [
+      "ials.sas.ac.uk"
+    ],
+    "tier": "directory",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=9",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-086",
+    "name": "SSRN Legal Scholarship Network",
+    "domains": [
+      "ssrn.com"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=9",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-087",
+    "name": "DOAJ / Law Network",
+    "domains": [
+      "doaj.org",
+      "lawnetwork.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=9",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-088",
+    "name": "H2O Open Casebook",
+    "domains": [
+      "opencasebook.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=9",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-089",
+    "name": "CALI eLangdell",
+    "domains": [
+      "cali.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=9",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-090",
+    "name": "Awesome Legal Data",
+    "domains": [
+      "github.com"
+    ],
+    "tier": "directory",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=9",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-091",
+    "name": "Völkerrechtsblog",
+    "domains": [
+      "voelkerrechtsblog.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=10",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-092",
+    "name": "Verfassungsblog / European Law Blog / IACL Blog",
+    "domains": [
+      "verfassungsblog.de",
+      "europeanlawblog.eu",
+      "iacl-aidc-blog.org"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=10",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-093",
+    "name": "EJIL Talk / Opinio Juris / In Custodia Legis",
+    "domains": [
+      "ejiltalk.org",
+      "opiniojuris.org",
+      "blogs.loc.gov"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=10",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-094",
+    "name": "Inter-American Court / Commission",
+    "domains": [
+      "corteidh.or.cr",
+      "oas.org"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=10",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-095",
+    "name": "African human rights system",
+    "domains": [
+      "african-court.org",
+      "achpr.au.int"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=10",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-096",
+    "name": "Pretoria University Law Press",
+    "domains": [
+      "pulp.up.ac.za"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=10",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-097",
+    "name": "Légifrance",
+    "domains": [
+      "legifrance.gouv.fr"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=10",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-098",
+    "name": "Gesetze im Internet",
+    "domains": [
+      "gesetze-im-internet.de"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=10",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-099",
+    "name": "Normattiva / Netherlands legislation / BOE",
+    "domains": [
+      "normattiva.it",
+      "wetten.overheid.nl",
+      "boe.es"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=10",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-100",
+    "name": "Gazettes.Africa / Laws.Africa",
+    "domains": [
+      "gazettes.africa",
+      "laws.africa"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=10",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-101",
+    "name": "Parliamentary Monitoring Group",
+    "domains": [
+      "pmg.org.za"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=11",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-102",
+    "name": "Korea Law Translation Center",
+    "domains": [
+      "elaw.klri.re.kr"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=11",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-103",
+    "name": "Taiwan Laws and Regulations",
+    "domains": [
+      "law.moj.gov.tw"
+    ],
+    "tier": "official",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=11",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-104",
+    "name": "Lawphil / Philippines Supreme Court E-Library",
+    "domains": [
+      "lawphil.net",
+      "elibrary.judiciary.gov.ph"
+    ],
+    "tier": "secondary",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=11",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-105",
+    "name": "LawHelp.org",
+    "domains": [
+      "lawhelp.org"
+    ],
+    "tier": "directory",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=11",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  },
+  {
+    "id": "tlg-106",
+    "name": "Advicenow",
+    "domains": [
+      "advicenow.org.uk"
+    ],
+    "tier": "directory",
+    "region": "International",
+    "guide": "https://www.thelegalgazette.org/resources?page=11",
+    "mapping_status": "candidate-domain; verify against guide and publisher"
+  }
+]
